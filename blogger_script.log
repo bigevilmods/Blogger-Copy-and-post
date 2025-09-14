@@ -1,0 +1,22 @@
+2025-09-07 13:29:19,222 - INFO - Iniciando script de scraping e publicação.
+2025-09-07 13:31:06,397 - INFO - Iniciando script de scraping e publicação.
+2025-09-07 13:32:07,955 - INFO - Processando artigo: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:32:13,402 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-07 13:32:16,033 - INFO - Post publicado: http://mundo-wrestlingbr.blogspot.com/2025/09/eventos.html
+2025-09-07 13:32:16,033 - INFO - Artigo publicado com sucesso: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:32:18,034 - INFO - Processando artigo: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:32:20,663 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-07 13:32:23,449 - INFO - Post publicado: http://mundo-wrestlingbr.blogspot.com/2025/09/eventos_7.html
+2025-09-07 13:32:23,449 - INFO - Artigo publicado com sucesso: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:33:26,908 - INFO - URL já processada: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:33:26,909 - INFO - URL já processada: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:34:28,356 - INFO - URL já processada: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:34:28,356 - INFO - URL já processada: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:35:29,663 - INFO - URL já processada: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:35:29,663 - INFO - URL já processada: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:36:31,020 - INFO - URL já processada: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:36:31,020 - INFO - URL já processada: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:37:32,404 - INFO - URL já processada: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:37:32,404 - INFO - URL já processada: https://www.wrestlingnewssource.com/feed/news/
+2025-09-07 13:38:33,719 - INFO - URL já processada: https://wrestlingnewssource.com/feed/news/
+2025-09-07 13:38:33,719 - INFO - URL já processada: https://www.wrestlingnewssource.com/feed/news/
